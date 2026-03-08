@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Melody's Store</title>
+
+<style>
+    /* Background setup */
+    body {
+        background: url('https://raw.githubusercontent.com/mercadaldarel6-cpu/Melody13/main/ohly1.jpg') no-repeat center center;
+        background-size: cover;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        color: white;
+    }
+
+    /* Table setup */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: center;
+    }
+
+    /* Header styling */
+    .header-title {
+        background-color: rgba(255, 0, 0, 0.8);
+        padding: 20px;
+        animation: slideDown 1.2s ease;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: 55px;
+        color: #ffffff;
+        text-shadow: 3px 3px 5px black;
+    }
+
+    h2 {
+        margin: 10px 0;
+        font-size: 30px;
+        color: yellow;
+        text-shadow: 2px 2px 4px black;
+    }
+
+    /* Navigation styling */
+    nav {
+        background-color: rgba(0, 0, 0, 0.6);
+        padding: 15px;
+    }
+
+    nav a {
+        font-size: 28px;
+        color: #00ffff;
+        text-decoration: none;
+        margin: 0 20px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #ffcc00;
+        text-shadow: 0 0 5px white;
+    }
+
+    /* Section titles */
+    .section-title {
+        font-size: 50px;
+        font-weight: bold;
+        color: black;
+        background-color: rgba(255,255,255,0.7);
+        padding: 10px;
+        border-radius: 10px;
+        display: inline-block;
+        margin: 20px 0;
+    }
+
+    /* Product images */
+    .product-img {
+        height: 300px;
+        border-radius: 15px;
+        margin: 20px;
+        border: 3px solid white;
+        box-shadow: 3px 3px 10px black;
+    }
+
+    /* Optional animation */
+    @keyframes slideDown {
+        from { transform: translateY(-50px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+</style>
+</head>
+
+<body>
+<table border="1">
+
+<tr>
+    <td colspan="8" class="header-title">
+        <h1>Melody's Store</h1>
+        <h2>Let me help you find what driedfish tastes the best.</h2>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="8">
+        <nav>
+            <a href="index.html">HOME</a> ||
+            <a href="event.html">EVENT</a> ||
+            <a href="contact.html">CONTACT US</a> ||
+            <a href="product.html">PRODUCTS</a>
+        </nav>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="8">
+        <span class="section-title">Affordable Products</span>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="8">
+        <img src="marialyn.jpg" class="product-img" alt="Product 1">
+        <img src="marialyn2.jpg" class="product-img" alt="Product 2">
+        <img src="marialyn3.jpg" class="product-img" alt="Product 3">
+    </td>
+</tr>
+
+</table>
+</body>
+</html>
+<!-- ✅ Absolute paths for GitHub Pages -->
